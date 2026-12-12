@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="docs/assets/banner.svg" alt="Playful — Rust Terminal Music Player" width="100%">
-</p>
-
-<p align="center">
-  <strong>Keyboard-driven Rust TUI music player powered by mpv JSON IPC, Lofty metadata tags, and Kitty inline album art.</strong>
+  <img src="docs/assets/banner.png" alt="Playful — Rust Terminal Music Player" width="100%">
 </p>
 
 <p align="center">
@@ -19,7 +15,7 @@
 ## Preview
 
 <p align="center">
-  <img src="docs/assets/preview-tui.svg" alt="Playful TUI layout with track list, Kitty album art, and playback bar" width="100%">
+  <img src="docs/assets/preview-tui.png" alt="Playful TUI layout with track list, Kitty album art, and playback bar" width="100%">
 </p>
 
 ## Highlights
@@ -102,7 +98,7 @@ src/
 ## Palette
 
 <p align="center">
-  <img src="docs/assets/palette.svg" alt="Playful TUI pastel color palette" width="100%">
+  <img src="docs/assets/palette.png" alt="Playful TUI pastel color palette" width="100%">
 </p>
 
 ## License
