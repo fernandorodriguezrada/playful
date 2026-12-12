@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/banner.png" alt="Playful — Rust Terminal Music Player" width="100%">
+  <img src="docs/assets/banner-hero.png" alt="Playful — Rust Terminal Music Player" width="100%">
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 ## Preview
 
 <p align="center">
-  <img src="docs/assets/preview-tui.png" alt="Playful TUI layout with track list, Kitty album art, and playback bar" width="100%">
+  <img src="docs/assets/screenshot-kitty.png" alt="Playful running in Kitty terminal with inline album art" width="100%">
 </p>
 
 ## Highlights
