@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 132" width="920" height="132" role="img" aria-label="TUI Color Palette · src/ui.rs">
+  <rect width="920" height="132" rx="14" fill="#14141C" stroke="#617285" stroke-width="1.2"/>
+  <text x="24" y="27" fill="#DFB8FF" font-family="ui-monospace, JetBrains Mono, monospace" font-size="11" font-weight="600" letter-spacing="1.2">TUI COLOR PALETTE · SRC/UI.RS</text>
+  
+  <g transform="translate(24.0, 42)">
+    <rect width="133.7" height="44" rx="8" fill="#FFB7D3" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="2" y="62" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Highlight (K)</text>
+    <text x="2" y="78" fill="#8291A5" font-family="ui-monospace, JetBrains Mono, Fira Code, monospace" font-size="11">#FFB7D3</text>
+  </g>
+  <g transform="translate(171.7, 42)">
+    <rect width="133.7" height="44" rx="8" fill="#DFB8FF" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="2" y="62" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Heading (P)</text>
+    <text x="2" y="78" fill="#8291A5" font-family="ui-monospace, JetBrains Mono, Fira Code, monospace" font-size="11">#DFB8FF</text>
+  </g>
+  <g transform="translate(319.3, 42)">
+    <rect width="133.7" height="44" rx="8" fill="#B1D3FE" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="2" y="62" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Progress (C)</text>
+    <text x="2" y="78" fill="#8291A5" font-family="ui-monospace, JetBrains Mono, Fira Code, monospace" font-size="11">#B1D3FE</text>
+  </g>
+  <g transform="translate(467.0, 42)">
+    <rect width="133.7" height="44" rx="8" fill="#A3F1CB" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="2" y="62" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Playback (T)</text>
+    <text x="2" y="78" fill="#8291A5" font-family="ui-monospace, JetBrains Mono, Fira Code, monospace" font-size="11">#A3F1CB</text>
+  </g>
+  <g transform="translate(614.7, 42)">
+    <rect width="133.7" height="44" rx="8" fill="#8291A5" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="2" y="62" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Labels (D2)</text>
+    <text x="2" y="78" fill="#8291A5" font-family="ui-monospace, JetBrains Mono, Fira Code, monospace" font-size="11">#8291A5</text>
+  </g>
+  <g transform="translate(762.3, 42)">
+    <rect width="133.7" height="44" rx="8" fill="#617285" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="2" y="62" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600">Borders (D)</text>
+    <text x="2" y="78" fill="#8291A5" font-family="ui-monospace, JetBrains Mono, Fira Code, monospace" font-size="11">#617285</text>
+  </g>
+</svg>
